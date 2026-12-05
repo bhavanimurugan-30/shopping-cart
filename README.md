@@ -10,7 +10,6 @@ A React + TypeScript frontend internship project based on the original ZEIT groc
 - Mock API order creation and order history
 - Order confirmation page
 - Cart persistence using localStorage
-- Lazy-loaded route pages
 - Context API + useReducer for shared shop preferences
 - TypeScript interfaces for products, cart items, customers and orders
 
@@ -59,7 +58,7 @@ Product and order data are stored in `db.json`. JSON Server writes newly created
 | Context API + useReducer | Shared shop display preferences |
 | useCallback | Stable add-to-cart callback in product cards |
 | Child-to-parent communication | ProductCard calls the parent-provided `onAdd` callback |
-| React Router + lazy | Navigation and code splitting |
+| React Router  | Navigation |
 | JSON Server | Mock backend for products and orders |
 
 ## Learning topics not mixed into this implementation
