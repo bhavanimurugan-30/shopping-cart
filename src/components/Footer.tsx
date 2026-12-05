@@ -1,0 +1,2 @@
+import { Box, Flex, Text } from '@chakra-ui/react';
+export default function Footer() { return <Box mt={20} bg="green.950" color="white"><Flex maxW="1200px" mx="auto" px={6} py={8} justify="space-between" wrap="wrap" gap={3}><Box><Text fontSize="xl" fontWeight="800">ZEIT</Text><Text color="green.100" fontSize="sm">Freshness delivered to your doorstep.</Text></Box><Text color="green.100" fontSize="sm" alignSelf="end">© {new Date().getFullYear()} ZEIT Fresh Market · Internship Project</Text></Flex></Box>; }
