@@ -1,0 +1,227 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "Fresh Apples",
+      "price": 120,
+      "unit": "kg",
+      "image": "/images/apple.jpg",
+      "category": "Fruits",
+      "description": "Crisp, naturally sweet apples selected for everyday freshness.",
+      "inStock": true
+    },
+    {
+      "id": "2",
+      "name": "Banana",
+      "price": 50,
+      "unit": "dozen",
+      "image": "/images/banana.jpg",
+      "category": "Fruits",
+      "description": "Fresh bananas, perfect for a healthy snack.",
+      "inStock": true
+    },
+    {
+      "id": "3",
+      "name": "Guava",
+      "price": 60,
+      "unit": "kg",
+      "image": "/images/guava.jpg",
+      "category": "Fruits",
+      "description": "Juicy guavas with a refreshing taste.",
+      "inStock": true
+    },
+    {
+      "id": "4",
+      "name": "Kiwi",
+      "price": 180,
+      "unit": "kg",
+      "image": "/images/kiwi.jpg",
+      "category": "Fruits",
+      "description": "Tangy and delicious kiwi fruit.",
+      "inStock": true
+    },
+    {
+      "id": "5",
+      "name": "Strawberry",
+      "price": 150,
+      "unit": "box",
+      "image": "/images/strawberry.jpg",
+      "category": "Fruits",
+      "description": "Sweet strawberries, carefully selected.",
+      "inStock": true
+    },
+    {
+      "id": "6",
+      "name": "Pineapple",
+      "price": 80,
+      "unit": "piece",
+      "image": "/images/Pineapple.jpg",
+      "category": "Fruits",
+      "description": "Tropical pineapple with a bright, sweet flavour.",
+      "inStock": true
+    },
+    {
+      "id": "7",
+      "name": "Watermelon",
+      "price": 40,
+      "unit": "kg",
+      "image": "/images/watermelon.jpg",
+      "category": "Fruits",
+      "description": "Refreshing watermelon for sunny days.",
+      "inStock": true
+    },
+    {
+      "id": "8",
+      "name": "Carrot",
+      "price": 60,
+      "unit": "kg",
+      "image": "/images/carrot.jpg",
+      "category": "Vegetables",
+      "description": "Crunchy carrots, great for meals and salads.",
+      "inStock": true
+    },
+    {
+      "id": "9",
+      "name": "Tomato",
+      "price": 40,
+      "unit": "kg",
+      "image": "/images/tomato.jpg",
+      "category": "Vegetables",
+      "description": "Fresh tomatoes for your daily cooking.",
+      "inStock": true
+    },
+    {
+      "id": "10",
+      "name": "Beetroot",
+      "price": 50,
+      "unit": "kg",
+      "image": "/images/beetroot.jpg",
+      "category": "Vegetables",
+      "description": "Earthy, vibrant beetroot packed with goodness.",
+      "inStock": true
+    },
+    {
+      "id": "11",
+      "name": "Potato",
+      "price": 35,
+      "unit": "kg",
+      "image": "/images/potato.jpg",
+      "category": "Vegetables",
+      "description": "Versatile everyday potatoes.",
+      "inStock": true
+    },
+    {
+      "id": "12",
+      "name": "Cabbage",
+      "price": 45,
+      "unit": "piece",
+      "image": "/images/Cabbage.jpg",
+      "category": "Vegetables",
+      "description": "Fresh cabbage with crisp leaves.",
+      "inStock": true
+    },
+    {
+      "id": "13",
+      "name": "Cauliflower",
+      "price": 55,
+      "unit": "piece",
+      "image": "/images/cauliflower.jpg",
+      "category": "Vegetables",
+      "description": "Fresh cauliflower for delicious home-cooked meals.",
+      "inStock": true
+    },
+    {
+      "id": "14",
+      "name": "Sweet Corn",
+      "price": 30,
+      "unit": "piece",
+      "image": "/images/corn.jpg",
+      "category": "Vegetables",
+      "description": "Tender sweet corn, naturally delicious.",
+      "inStock": true
+    },
+    {
+      "id": "15",
+      "name": "Onion",
+      "price": 45,
+      "unit": "kg",
+      "image": "/images/onion.jpg",
+      "category": "Vegetables",
+      "description": "Fresh onions, a kitchen essential.",
+      "inStock": true
+    },
+    {
+      "id": "16",
+      "name": "Lady's Finger",
+      "price": 40,
+      "unit": "kg",
+      "image": "/images/lady'sfinger.jpg",
+      "category": "Vegetables",
+      "description": "Tender okra for everyday cooking.",
+      "inStock": true
+    },
+    {
+      "id": "17",
+      "name": "Garlic",
+      "price": 90,
+      "unit": "kg",
+      "image": "/images/garlic.jpg",
+      "category": "Vegetables",
+      "description": "Aromatic garlic bulbs.",
+      "inStock": true
+    },
+    {
+      "id": "18",
+      "name": "Spring Onion",
+      "price": 35,
+      "unit": "bunch",
+      "image": "/images/springonion.jpg",
+      "category": "Vegetables",
+      "description": "Fresh spring onions for a flavourful finish.",
+      "inStock": true
+    }
+  ],
+  "orders": [
+    {
+      "orderNumber": "ZEIT-69472155",
+      "items": [
+        {
+          "id": "3",
+          "name": "Guava",
+          "price": 60,
+          "unit": "kg",
+          "image": "/images/guava.jpg",
+          "category": "Fruits",
+          "description": "Juicy guavas with a refreshing taste.",
+          "inStock": true,
+          "quantity": 1
+        },
+        {
+          "id": "2",
+          "name": "Banana",
+          "price": 50,
+          "unit": "dozen",
+          "image": "/images/banana.jpg",
+          "category": "Fruits",
+          "description": "Fresh bananas, perfect for a healthy snack.",
+          "inStock": true,
+          "quantity": 2
+        }
+      ],
+      "customer": {
+        "fullName": "3w45678",
+        "email": "tl@gmail.com",
+        "phone": "34567890-=",
+        "address": "3whjb,m",
+        "city": "tti7",
+        "pincode": "jnhjuhu"
+      },
+      "subtotal": 160,
+      "deliveryFee": 40,
+      "total": 200,
+      "status": "Placed",
+      "createdAt": "2026-12-05T11:17:52.156Z",
+      "id": 1
+    }
+  ]
+}
